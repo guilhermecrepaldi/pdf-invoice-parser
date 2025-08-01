@@ -1,0 +1,42 @@
+DADOS SIMULADOS DE NFCe (NAO E UM PDF REAL - APENAS TEXTO PARA TESTE)
+
+NFCe - Nota Fiscal de Consumidor Eletronica
+Cupom Fiscal
+
+EMITENTE:
+Estabelecimento: Supermercado Bom Preco Ltda
+CNPJ: 11.222.333/0001-44
+Endereco: Rua das Flores, 200 - Sao Paulo, SP
+
+Numero: 987654  Serie: 4
+Data: 20/08/2025 15:30:00
+
+CONSUMIDOR:
+CPF/CNPJ: 123.456.789-00
+Consumidor: COMPRADOR NAO IDENTIFICADO
+
+ITEM  CODIGO  DESCRICAO                    QTD   VL UNIT   VL TOTAL
+001   789123  Arroz Tipo 1 5kg              2    25,90     51,80
+002   789456  Feijao Preto 1kg              3     8,50     25,50
+003   789789  Acucar Refinado 2kg           2     6,80     13,60
+004   789012  Cafe Torrado 500g             1    18,90     18,90
+005   789345  Oleo de Soja 900ml            4     7,20     28,80
+006   789678  Leite Integral 1L             6     5,60     33,60
+007   789901  Pao de Forma 500g             2     9,90     19,80
+008   789234  Manteiga 200g                 3    12,50     37,50
+009   789567  Queijo Mussarela 500g         1    24,90     24,90
+010   789890  Presunto 500g                 1    18,50     18,50
+
+TOTAIS:
+Subtotal: 272,90
+Desconto: 5,00
+Valor Total: R$ 267,90
+
+FORMA DE PAGAMENTO:
+Cartao Debito: R$ 100,00
+Dinheiro: R$ 200,00
+Troco: R$ 32,10
+
+Chave de acesso: 35200511122233344455566677788899900098765432109
+
+QR-CODE: https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=35200511122233344455566677788899900098765432109|2|1|1|267.90|f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0

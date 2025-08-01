@@ -1,0 +1,44 @@
+DADOS SIMULADOS DE NFe (NAO E UM PDF REAL - APENAS TEXTO PARA TESTE)
+
+NFe - Nota Fiscal Eletronica
+Chave de acesso: 35200511122233344455566677788899900012345678901234
+Numero: 123456  Serie: 1
+Emissao: 15/08/2025 14:30:00
+Natureza da Operacao: Venda de Mercadoria
+CFOP: 5.102
+
+EMITENTE:
+Razao Social: Tech Solutions Comercio de Eletronicos Ltda
+CNPJ: 11.222.333/0001-44
+Endereco: Av. Paulista, 1000 - Sao Paulo, SP
+
+DESTINATARIO:
+Razao Social: Distribuidora Nacional de Componentes SA
+CNPJ: 55.666.777/0001-88
+Endereco: Rua das Industrias, 500 - Campinas, SP
+
+DADOS DOS PRODUTOS
+Codigo  Descricao                   Qtd   Vl Unit   Vl Total
+001     Notebook Dell Inspiron       10   4.500,00  45.000,00
+002     Monitor LG 27                15   1.200,00  18.000,00
+003     Teclado Mecanico             30     250,00   7.500,00
+004     Mouse Sem Fio                50      80,00   4.000,00
+005     Webcam HD                    20     350,00   7.000,00
+
+TOTAIS:
+Base de Calculo ICMS: 65.000,00
+Valor ICMS: 11.700,00
+Valor Total Produtos: 81.500,00
+Valor Frete: 1.200,00
+Valor Seguro: 500,00
+Valor Desconto: 2.000,00
+Valor Total Nota: 81.200,00
+
+TRANSPORTADOR:
+Razao Social: Transportadora Rapida Ltda
+CNPJ: 99.888.777/0001-11
+Placa: ABC-1234
+
+DADOS ADICIONAIS:
+Informacoes complementares: Pedido 2025-08-01
+Reservado ao Fisco: NF-e emitida em ambiente de homologacao
